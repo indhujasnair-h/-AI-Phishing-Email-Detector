@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+.venv313/
+venv/
+
+# Environment variables
+.env
+
+# Generated machine learning model
+models/*.joblib
+
+# Dataset backup
+data/emails_backup.csv
+
+# OS files
+.DS_Store
+Thumbs.db
